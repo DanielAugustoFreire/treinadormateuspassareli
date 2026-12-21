@@ -56,6 +56,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (expandBtn && lightbox) {
     function openLightbox() {
+      // Carrega a imagem grande só quando o lightbox é aberto
+      var lightboxImg = lightbox.querySelector('img[data-src]');
+      if (lightboxImg) {
+        lightboxImg.src = lightboxImg.getAttribute('data-src');
+        lightboxImg.removeAttribute('data-src');
+      }
       lightbox.removeAttribute('inert');
       lightbox.removeAttribute('aria-hidden');
       lightbox.classList.add('is-open');
