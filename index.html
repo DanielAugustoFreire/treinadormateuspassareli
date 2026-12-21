@@ -79,7 +79,6 @@
       <a href="#galeria" class="mobile-menu-link">Galeria</a>
       <a href="#planos" class="mobile-menu-link">Planos</a>
       <a href="#avaliacao" class="mobile-menu-link">Avaliação</a>
-      <a href="#resultados" class="mobile-menu-link">Transformações</a>
     </nav>
     <div class="mobile-menu-footer">
       <a href="https://api.whatsapp.com/send?phone=5518996602676&text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20hor%C3%A1rios%20de%20Personal!"
@@ -321,37 +320,6 @@
       </div>
     </section>
 
-    <!-- ANTES E DEPOIS -->
-    <section class="antesdepois" id="resultados" aria-labelledby="resultados-titulo">
-      <div class="antesdepois-header">
-        <div class="section-label">Transformações</div>
-        <h2 id="resultados-titulo">Antes e <span class="text-blue">depois</span></h2>
-        <p>Resultados reais com acompanhamento personalizado</p>
-      </div>
-      <div class="antesdepois-stage">
-        <div class="antesdepois-viewport" data-antesdepois-viewport>
-          <div class="antesdepois-track" data-antesdepois-track>
-            <div class="antesdepois-item"><img src="used_images/antes-depois-01-1080.webp" srcset="used_images/antes-depois-01-540.webp 540w, used_images/antes-depois-01-1080.webp 1080w" sizes="(max-width: 900px) 84vw, min(30vw, 410px)" width="1080" height="1080" loading="lazy" decoding="async" alt="Transformação 1"></div>
-            <div class="antesdepois-item"><img src="used_images/antes-depois-02-1080.webp" srcset="used_images/antes-depois-02-540.webp 540w, used_images/antes-depois-02-1080.webp 1080w" sizes="(max-width: 900px) 84vw, min(30vw, 410px)" width="1080" height="1080" loading="lazy" decoding="async" alt="Transformação 2"></div>
-            <div class="antesdepois-item"><img src="used_images/antes-depois-03-1080.webp" srcset="used_images/antes-depois-03-540.webp 540w, used_images/antes-depois-03-1080.webp 1080w" sizes="(max-width: 900px) 84vw, min(30vw, 410px)" width="1080" height="1080" loading="lazy" decoding="async" alt="Transformação 3"></div>
-            <div class="antesdepois-item"><img src="used_images/antes-depois-04-1080.webp" srcset="used_images/antes-depois-04-540.webp 540w, used_images/antes-depois-04-1080.webp 1080w" sizes="(max-width: 900px) 84vw, min(30vw, 410px)" width="1080" height="1080" loading="lazy" decoding="async" alt="Transformação 4"></div>
-          </div>
-        </div>
-        <div class="antesdepois-nav">
-          <div class="antesdepois-counter" data-antesdepois-counter aria-live="polite">01 / 04</div>
-          <div class="antesdepois-controls">
-            <button class="carousel-btn" type="button" data-antesdepois-prev aria-label="Transformação anterior">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.5 4.5L8 12l7.5 7.5-1.4 1.4L5.2 12l8.9-8.9 1.4 1.4z"/></svg>
-            </button>
-            <button class="carousel-btn" type="button" data-antesdepois-next aria-label="Próxima transformação">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.5 19.5L16 12 8.5 4.5l1.4-1.4 8.9 8.9-8.9 8.9-1.4-1.4z"/></svg>
-            </button>
-          </div>
-        </div>
-        <div class="carousel-dots" data-antesdepois-dots role="tablist" aria-label="Navegar pelas transformações"></div>
-      </div>
-    </section>
-
     <!-- MARQUEE -->
     <div class="marquee-wrap" aria-hidden="true">
       <div class="marquee-track">
@@ -480,19 +448,38 @@
     <section class="cta-full" id="quer-ser-meu-aluno" aria-labelledby="cta-titulo">
       <div class="cta-full-bg" aria-hidden="true"></div>
       <div class="cta-full-content">
+
+        <!-- Etiqueta -->
         <span class="cta-label">Comece hoje</span>
-        <h2 id="cta-titulo">Quer ser<br>meu <span>aluno?</span></h2>
-        <p>Entre em contato pelo WhatsApp e dê o primeiro passo rumo ao seu objetivo.</p>
-        <a href="https://api.whatsapp.com/send?phone=5518996602676&text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20hor%C3%A1rios%20de%20Personal!"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn-cta-main">
+
+        <!-- Título -->
+        <h2 id="cta-titulo">
+          Quer ser<br>
+          meu <span>aluno?</span>
+        </h2>
+
+        <!-- Texto de apoio -->
+        <p>
+          Entre em contato pelo WhatsApp e dê o primeiro passo
+          rumo ao seu objetivo.
+        </p>
+
+        <!-- Botão do WhatsApp -->
+        <a
+          href="https://api.whatsapp.com/send?phone=5518996602676&text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20hor%C3%A1rios%20de%20Personal!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-cta-main"
+        >
+          <!-- Ícone do WhatsApp -->
           <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true">
             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
             <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L0 24l6.343-1.524A11.933 11.933 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.87 0-3.63-.484-5.16-1.337l-.37-.218-3.767.906.944-3.668-.24-.39A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
           </svg>
-          Enviar mensagem: 18 99660-2676
+
+          Fale comigo
         </a>
+
       </div>
     </section>
 
