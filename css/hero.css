@@ -137,7 +137,7 @@
         rgba(10, 10, 10, 0.82) 70%,
         rgba(10, 10, 10, 0.97) 100%
       ),
-      url('../used_images/mateus1-480x628-c-default.jpg') center top / cover no-repeat;
+      url('../used_images/mateus1-480x628-c-default-480.webp') center top / cover no-repeat;
   }
 
   .hero-grid {
