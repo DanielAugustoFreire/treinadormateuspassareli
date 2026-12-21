@@ -228,93 +228,7 @@
 }
 
 /* =============================================
-   ANTES E DEPOIS
-   ============================================= */
-.antesdepois {
-  padding: 100px 60px;
-  background: var(--surface);
-}
-
-.antesdepois-header {
-  margin-bottom: 34px;
-}
-
-.antesdepois-header h2 {
-  font-size: clamp(36px, 5vw, 72px);
-  color: var(--white);
-  margin-bottom: 8px;
-}
-
-.antesdepois-header p {
-  color: var(--muted);
-  font-size: 16px;
-}
-
-.antesdepois-stage {
-  position: relative;
-}
-
-.antesdepois-viewport {
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
-  border: 1px solid rgba(240, 228, 207, 0.1);
-  border-radius: 28px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
-}
-
-.antesdepois-viewport::-webkit-scrollbar {
-  display: none;
-}
-
-.antesdepois-track {
-  display: flex;
-  gap: 18px;
-  align-items: flex-start;
-}
-
-.antesdepois-item {
-  flex: 0 0 280px;
-  overflow: hidden;
-  border-radius: 22px;
-}
-
-.antesdepois-item img {
-  width: 100%;
-  height: auto;
-  display: block;
-  transition: transform 0.3s ease;
-}
-
-.antesdepois-item:hover img {
-  transform: scale(1.01);
-}
-
-.antesdepois-nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-top: 18px;
-}
-
-.antesdepois-counter {
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.antesdepois-controls {
-  display: flex;
-  gap: 10px;
-}
-
-/* =============================================
-   RESPONSIVO — GALERIA E ANTES/DEPOIS
+   RESPONSIVO — GALERIA
    ============================================= */
 @media (max-width: 900px) {
   .galeria {
@@ -376,44 +290,6 @@
     width: 7px;
     height: 7px;
   }
-
-  .antesdepois {
-    padding: 78px 28px 86px;
-  }
-
-  .antesdepois-header {
-    margin-bottom: 28px;
-  }
-
-  .antesdepois-viewport {
-    border-radius: 22px;
-  }
-
-  .antesdepois-track {
-    gap: 12px;
-    padding: 14px;
-  }
-
-  .antesdepois-item {
-    flex: 0 0 84vw;
-  }
-
-  .antesdepois-item img {
-    height: auto;
-    object-fit: initial;
-  }
-
-  .antesdepois-nav {
-    padding: 0;
-  }
-
-  .antesdepois-counter {
-    display: none;
-  }
-
-  .antesdepois-controls {
-    margin-left: auto;
-  }
 }
 
 @media (min-width: 901px) {
@@ -433,15 +309,5 @@
 
   .galeria-header p {
     max-width: 310px;
-  }
-
-  .antesdepois-track {
-    padding: 28px;
-  }
-
-  .antesdepois-item {
-    flex-basis: min(30vw, 410px);
-    aspect-ratio: 3 / 4;
-    border-radius: 26px;
   }
 }

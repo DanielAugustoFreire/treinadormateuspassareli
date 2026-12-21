@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ============================================
   // CARROSSEL GENÉRICO
-  // Reutilizado pela Galeria e pelo Antes/Depois
+  // Usado pela Galeria
   // ============================================
   function setupCarousel(config) {
     var root     = document.querySelector(config.rootSelector);
@@ -277,18 +277,6 @@ document.addEventListener('DOMContentLoaded', function () {
     dotsSelector:     '[data-galeria-dots]',
     dotClass:         'carousel-dot',
     intervalMs:       4200
-  });
-
-  setupCarousel({
-    rootSelector:     '.antesdepois',
-    viewportSelector: '[data-antesdepois-viewport]',
-    itemSelector:     '.antesdepois-item',
-    prevSelector:     '[data-antesdepois-prev]',
-    nextSelector:     '[data-antesdepois-next]',
-    counterSelector:  '[data-antesdepois-counter]',
-    dotsSelector:     '[data-antesdepois-dots]',
-    dotClass:         'carousel-dot',
-    intervalMs:       5000
   });
 
   // ============================================
